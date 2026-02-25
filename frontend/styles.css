@@ -1,0 +1,47 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: #fffaf3; /* Cream */
+  color: #4b0033; /* Deep Plum */
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #4b0033;
+}
+
+button {
+  background: #e6a8a1; /* Blush Pink */
+  border-radius: 8px;
+  border: none;
+  padding: 12px 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+}
+
+button:hover {
+  background: #a64b79; /* Deep Plum hover */
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: #fdf6f0;
+}
+
+.categories {
+  display: flex;
+  justify-content: space-around;
+}
+
+.card {
+  background: white;
+  border: 2px solid #e6a8a1;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
